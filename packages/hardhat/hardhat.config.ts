@@ -28,7 +28,7 @@ const config: HardhatUserConfig = {
   solidity: {
     compilers: [
       {
-        version: "0.7.0",
+        version: "0.8.20",
         settings: {
           optimizer: {
             enabled: true,
